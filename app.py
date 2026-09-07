@@ -9,6 +9,8 @@ import streamlit as st
 
 from src.services.llm_service import GroqLLMService
 from src.services.hirelens_pipeline import (
+import utils.transport
+import utils.session
     HireLensPipeline,
     HireLensPipelineError,
 )
